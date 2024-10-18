@@ -22,7 +22,8 @@ from langchain.vectorstores import FAISS
 import fitz  #PDF
 #test
 from dotenv import load_dotenv
-load_dotenv()
+#load_dotenv()
+import config
 
 with open('styles.css') as f:
     st.markdown(f'<style>{f.read()}</style>', unsafe_allow_html=True)
