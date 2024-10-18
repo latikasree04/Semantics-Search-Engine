@@ -20,7 +20,7 @@ from langchain_community.embeddings import OpenAIEmbeddings
 from langchain_openai import OpenAIEmbeddings
 from langchain.vectorstores import FAISS
 import fitz  #PDF
-
+#test
 from dotenv import load_dotenv
 load_dotenv()
 
