@@ -1,2 +1,11 @@
 .env
 notebooks/
+
+# secrets
+.env
+.env.*
+
+# virtualenv
+.venv/
+__pycache__/
+*.pyc
